@@ -1,0 +1,7 @@
+# List only the packages needed to run predict.py (avoid raw `pip freeze` from Windows/macOS/Colab).
+numpy
+pillow
+# Example additions:
+# torch>=2.0
+# torchvision
+# ultralytics
